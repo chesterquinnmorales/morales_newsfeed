@@ -15,7 +15,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
     return Container(
       color: Colors.white,
       width: ScreenUtil().screenWidth,
-      child: Column(
+      child: ListView(
         children: [
         NotificationWidget(
           description: 'Unusual magical activity detected near New York.',
