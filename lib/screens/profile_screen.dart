@@ -26,8 +26,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     height: 200,
                     decoration: const BoxDecoration(
                       image: DecorationImage(
-                        image: NetworkImage(
-                          'https://images.hdqwalls.com/download/thor-battling-doctor-doom-in-avengers-doomsday-gr-3840x2400.jpg',
+                        image: AssetImage(
+                          'assets/images/thorvsdoom.jpg',
                         ),
                         fit: BoxFit.cover,
                       ),
@@ -87,7 +87,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     Row(
                       children: const [
                         Text(
-                          '3K',
+                          '9B',
                           style: TextStyle(
                             fontWeight: FontWeight.bold,
                           ),

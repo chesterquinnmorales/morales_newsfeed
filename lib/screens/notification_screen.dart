@@ -21,6 +21,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
           description: 'Unusual magical activity detected near New York.',
           post: 'Mystic Alert',
           name: 'Doctor Strange',
+          imageUrl: 'assets/images/dr.strange.png',
         ),
         Divider(),
 
@@ -28,6 +29,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
           description: 'Ruler of Latveria and master of science and magic.',
           post: 'Latveria Update',
           name: 'Doctor Doom',
+          imageUrl: 'assets/images/dr.strange.png',
         ),
         Divider(),
 
